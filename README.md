@@ -5,6 +5,10 @@
 <p align="center"><strong>Capture your app window as a PNG or block screenshots on sensitive screens.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/screenshots"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/screenshots?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/Screenshots.php">PHP API</a> ·
