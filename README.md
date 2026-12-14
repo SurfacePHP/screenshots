@@ -25,6 +25,10 @@ composer require surfacephp/screenshots
 
 Rebuild your Android app (API 33+).
 
+The iOS development backend captures the app window to a temporary PNG.
+iOS cannot prevent still screenshots: `protect()` reports an error and
+`isProtected()` returns false. Recording privacy is a separate window API.
+
 ## Usage
 
 Enable protection before showing private content. Disable it when leaving the screen.
