@@ -53,3 +53,8 @@ App window PNG capture and FLAG_SECURE protection. capture returns an app-privat
 ## Sponsors
 
 **Fully funded by [Layeron](https://layeron.dev).** · [Open Collective](https://opencollective.com/surfacephp) · [Become a sponsor](https://github.com/SurfacePHP/surface#sponsors)
+
+
+## Desktop support
+
+Desktop capture returns a private PNG path. On Linux the interactive XDG Screenshot portal may select the entire display and retain its own copy. On macOS use the window picker with Screen Recording permission. On Windows PrintWindow captures the app window; GPU surfaces may be blank. No capture protection. Delete sensitive PNGs when finished.
