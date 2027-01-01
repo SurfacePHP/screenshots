@@ -23,4 +23,21 @@ final class Screenshots
     {
         return Native::request('screenshots', 'capture');
     }
+
+    /** Begin observing recording visibility; resolve to the current boolean state. */
+    public static function watchRecording(): NativeRequest
+    {
+        return Native::request('screenshots', 'watchRecording');
+    }
+
+    /** Resolve to the next boolean transition, or null if the queue is empty. */
+    public static function nextRecordingChange(): NativeRequest
+    {
+        return Native::request('screenshots', 'nextRecordingChange');
+    }
+
+    public static function stopWatching(): NativeRequest
+    {
+        return Native::request('screenshots', 'stopWatching');
+    }
 }
